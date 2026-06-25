@@ -99,6 +99,12 @@ class MiniSIEMApp {
       this.spawnSystemWarning(`FIREWALL BLOCKADE: Blacklisted host IP ${blockedIP} on Edge routers.`);
     });
 
+    if (this.db.useFallback) {
+      setTimeout(() => {
+        this.spawnSystemWarning('DATA STORAGE SIGNAL: Browser settings block persistent database. Running in temporary In-Memory database fallback mode.');
+      }, 1000);
+    }
+
     this.refreshSidebarStats();
   }
 
