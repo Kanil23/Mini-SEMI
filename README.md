@@ -21,7 +21,7 @@ The application is fully optimized for **Vercel** deployment. You can easily hos
 CryptoChat implements a hybrid encryption scheme:
 *   **Asymmetric Encryption (RSA-OAEP 2048-bit)**: Used for secure identity announcement and session key exchange.
 *   **Symmetric Encryption (AES-GCM 256-bit)**: Used for high-speed, authenticated encryption of actual message payloads.
-*   **SHA-256 Key Fingerprinting**: Used to verify the integrity and identity of peer public keys.
+
 
 ### Cryptographic Handshake Protocol
 
